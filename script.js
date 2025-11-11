@@ -59,4 +59,4 @@ function removeItem(idx) {
     saveItems();
 }
 
-loadItems();
+document.addEventListener("DOMContentLoaded", loadItems);
